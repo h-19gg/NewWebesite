@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>مشروع خلية نحل ذكية</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🐝 مشروع خلية نحل ذكية</h1>
+      <nav>
+        <a href="#about">عن المشروع</a>
+        <a href="#features">المميزات</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>عن المشروع</h2>
+        <p>
+          يهدف هذا المشروع إلى مراقبة حالة الخلية (درجة الحرارة، الرطوبة،
+          الصوت) باستخدام حساسات متصلة بالإنترنت عبر وحدة ESP32، مع عرض البيانات
+          على تطبيق الهاتف.
+        </p>
+        <img src="images/beehive.jpg" alt="خلية نحل" />
+      </section>
+
+      <section id="features">
+        <h2>المميزات</h2>
+        <ul>
+          <li>قراءة درجة الحرارة والرطوبة داخل الخلية.</li>
+          <li>كشف النشاط الصوتي للنحل.</li>
+          <li>إرسال البيانات إلى الهاتف عبر الإنترنت.</li>
+          <li>تنبيهات في حال وجود مشاكل.</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2>تواصل معنا</h2>
+        <form>
+          <label>اسمك:</label>
+          <input type="text" required />
+          <label>بريدك الإلكتروني:</label>
+          <input type="email" required />
+          <label>رسالتك:</label>
+          <textarea required></textarea>
+          <button type="submit">إرسال</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 مشروع خلية نحل ذكية</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
